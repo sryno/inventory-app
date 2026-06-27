@@ -1,0 +1,28 @@
+channels:
+    - defaults
+    - conda-forge
+    - plotly
+dependencies:
+    - python=3.11
+    - pandas
+    - numpy
+    - pillow
+    - sqlite
+    - pytesseract
+    - pip
+    - pip:
+        - pyyaml
+        - pillow-heif
+        - dash-ag-grid
+        - python-dotenv
+        - plotly
+        - dash
+        - dash-bootstrap-components
+        - dash-core-components
+        - dash-html-components
+        - dash-table
+        - openai
+        - opencv-python
+        - awscli
+        - boto3
+        - gunicorn
